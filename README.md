@@ -1,3 +1,19 @@
+<div align="center">
+
+# Home Lab Network Security
+### Network Segmentation · IDS · VPN · SIEM
+
+![status: legacy project](https://img.shields.io/badge/status-legacy%20project-64748b?style=flat-square)
+![platform: Ubuntu](https://img.shields.io/badge/platform-Ubuntu-2563eb?style=flat-square)
+
+[License](LICENSE)
+
+</div>
+
+[Enterprise-Inspired Security Architecture Using Ubuntu Server, Suricata, WireGuard, and Wazuh](#enterprise-inspired-security-architecture-using-ubuntu-server-suricata-wireguard-and-wazuh) · [Project Overview](#project-overview) · [📊 Project at a Glance](#-project-at-a-glance) · [📋 Table of Contents](#-table-of-contents) · [Architecture Overview](#architecture-overview) · [Engineering Capabilities Demonstrated](#engineering-capabilities-demonstrated)
+
+---
+
 > [!IMPORTANT]
 > ## 📦 Legacy Engineering Portfolio Project
 >
@@ -11,16 +27,9 @@
 >
 > Addresses shown in this legacy record are sanitized documentation examples and are not the current production topology.
 
-# 🛡️ Software-Defined Network Security Infrastructure
 
 ## Enterprise-Inspired Security Architecture Using Ubuntu Server, Suricata, WireGuard, and Wazuh
 
-![Status](https://img.shields.io/badge/Status-Legacy_Project-6f42c1)
-![Portfolio](https://img.shields.io/badge/Portfolio-Historical_Engineering_Project-blue)
-![Suricata](https://img.shields.io/badge/Suricata-8.0.5-orange)
-![WireGuard](https://img.shields.io/badge/WireGuard-VPN-blueviolet)
-![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-teal)
-![Security+](https://img.shields.io/badge/CompTIA-Security%2B%20SY0--701-red)
 
 ---
 
