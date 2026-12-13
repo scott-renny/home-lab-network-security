@@ -14,18 +14,9 @@
 
 ---
 
-> [!IMPORTANT]
-> ## 📦 Legacy Engineering Portfolio Project
+> **Historical engineering record.** I explored Linux-based segmentation, Suricata, WireGuard and Wazuh under consumer-router constraints. Four recorded incidents and the original validation notes are the evidence; this is not a claim of current network isolation.
 >
-> This repository documents one of the infrastructure engineering projects I completed while developing my home lab.
->
-> Rather than deleting or replacing it, I have intentionally preserved it as part of my **Legacy Project Archive** to document my growth as an infrastructure and cybersecurity engineer.
->
-> This project demonstrates the design and implementation of a software-defined network security architecture using Ubuntu Server, Suricata IDS/IPS, WireGuard VPN, Wazuh SIEM, and layered Linux security controls.
->
-> Every engineering decision, deployment issue, troubleshooting step, and lesson learned has been preserved to document the engineering process—not just the finished solution.
->
-> Addresses shown in this legacy record are sanitized documentation examples and are not the current production topology.
+> Current work: [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Portfolio](https://scott-renny.github.io/) · [Legacy index](https://github.com/scott-renny/legacy-project-archive). Original evidence is retained; configurations and results are not current deployment guidance.
 
 
 ## Enterprise-Inspired Security Architecture Using Ubuntu Server, Suricata, WireGuard, and Wazuh
