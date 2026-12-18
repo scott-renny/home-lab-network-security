@@ -131,7 +131,7 @@ sudo modprobe 8021q
 lsmod | grep 8021q
 ```
 
-![8021q kernel module loaded](screenshots/01-8021q-module-loaded.png)
+![8021q kernel module loaded](screenshots/01-8021q-module-loaded_2.png)
 
 ### Step 2 — Load NAT modules
 
@@ -157,7 +157,7 @@ sudo ip link add link wlp2s0 name wlp2s0.20 type vlan id 20
 sudo ip link set dev wlp2s0.20 up
 ```
 
-![VLAN interfaces UP](screenshots/02-vlan-interfaces-up.png)
+![VLAN interfaces UP](screenshots/02-vlan-interfaces-up_1.png)
 
 ### Step 4 — Assign IP addresses and verify
 
@@ -312,7 +312,7 @@ Four real incidents occurred during this build. Each is documented in SOC format
 | [IR-001](docs/IR-001-yaml-parse-error.md) | Medium | YAML parse error after sed corrupted suricata.yaml indentation |
 | [IR-002](docs/IR-002-wazuh-queue-flood.md) | High | Wazuh agent queue flooding from Suricata EVE JSON volume |
 | [IR-003](docs/IR-003-suricatasc-reload.md) | Low | suricatasc rules-reload command removed in Suricata 8.x |
-| [IR-004](docs/IR-004-wireguard-keys-perms.md) | Info | WireGuard keys directory permission denied — expected behaviour |
+| [IR-004](docs/IR-004-wiregaurd-keys-perms.md) | Info | WireGuard keys directory permission denied — expected behaviour |
 
 ---
 
@@ -391,13 +391,9 @@ Every project in my Legacy Project Archive has been preserved intentionally to d
 
 # Current Engineering Focus
 
-- 🛡️ Cyber Operations Center Engineering Program *(Flagship Project)*
-- 🏗️ Project Atlas
-- 📡 [NET-WATCH](https://github.com/scott-renny/netwatch)
-- 🪖 [Project Hermes](https://github.com/scott-renny/project-hermes)
-- 🐺 [Project Cerberus](https://github.com/scott-renny/project-cerberus-build)
-- ⚔️ [Project Ares](https://github.com/scott-renny/project_ares)
-- ☀️ [Project Apollo](https://github.com/scott-renny/project-apollo)
+Current projects and lab definitions are indexed in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) and the [engineering portfolio](https://scott-renny.github.io/). The original [COC program](https://github.com/scott-renny/cyber-operations-center-engineering-program), [NET-WATCH](https://github.com/scott-renny/netwatch) and [Project Hermes](https://github.com/scott-renny/project-hermes) remain historical records. Active successor work is organized in [MAIN-01](https://github.com/scott-renny/darkstar-main-01), [LT-01](https://github.com/scott-renny/darkstar-lt-01), [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo) and the other owning domain repositories; see [planned HOST-01 scope](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md). No historical deployment or assurance transfers automatically.
+
+Current lab exercises and validation gates: [network engineering](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md#networking--darkstar-net).
 
 ---
 
